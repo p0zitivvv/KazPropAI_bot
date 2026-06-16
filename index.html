@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KazProp AI — Экономьте до 20 часов в месяц на рутинной работе риелтора</title>
+    <meta name="description"
+        content="AI-ассистент для риелторов Казахстана. Автоматизация недвижимости, генерация объявлений и оценка недвижимости прямо в Telegram.">
+    <meta name="keywords"
+        content="AI для риелторов, Риелтор Казахстан, Недвижимость Казахстан, Автоматизация недвижимости">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header / Nav -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">KazProp AI</div>
+            <a href="#early-access" class="btn btn-outline btn-sm">Ранний доступ</a>
+        </div>
+    </header>
+
+    <!-- 1. Hero -->
+    <section class="section hero">
+        <div class="background-glow"></div>
+        <div class="container hero-container text-center">
+            <div class="badge-pill mb-6">
+                <span class="live-dot"></span>
+                Работает прямо в Telegram
+            </div>
+            <h1 class="hero-title">Экономьте до 20 часов в месяц на <span class="text-gradient">рутинной работе
+                    риелтора</span></h1>
+            <p class="hero-subtitle">Объявления, оценка недвижимости и документы за 30 секунд прямо в Telegram.</p>
+
+            <div class="hero-actions">
+                <a href="#early-access" class="btn btn-primary">Получить ранний доступ</a>
+                <a href="#demo" class="btn btn-secondary">Посмотреть демо</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Проблема -->
+    <section class="section problem">
+        <div class="container text-center">
+            <h2 class="section-title">Сколько времени вы сжигаете?</h2>
+            <div class="stats-grid">
+                <div class="stat-card glass-card">
+                    <div class="stat-value">5</div>
+                    <div class="stat-label">объявлений в день</div>
+                </div>
+                <div class="stat-multiplier">×</div>
+                <div class="stat-card glass-card">
+                    <div class="stat-value">15</div>
+                    <div class="stat-label">минут на объявление</div>
+                </div>
+                <div class="stat-multiplier">×</div>
+                <div class="stat-card glass-card">
+                    <div class="stat-value">25</div>
+                    <div class="stat-label">рабочих дней</div>
+                </div>
+                <div class="stat-equals">=</div>
+                <div class="stat-card glass-card highlight-card">
+                    <div class="stat-value text-gradient">31+</div>
+                    <div class="stat-label">час рутины каждый месяц</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Демонстрация продукта -->
+    <section id="demo" class="section demo">
+        <div class="background-glow secondary-glow"></div>
+        <div class="container text-center">
+            <h2 class="section-title">Работает за 30 секунд</h2>
+            <p class="section-subtitle">Просто отправьте короткое сообщение в Telegram, и AI сделает остальное.</p>
+
+            <div class="demo-wrapper">
+                <div class="tg-mockup glass-card">
+                    <div class="tg-header">
+                        <div class="tg-avatar">🤖</div>
+                        <div class="tg-info">
+                            <div class="tg-name">KazProp AI</div>
+                            <div class="tg-status">bot</div>
+                        </div>
+                    </div>
+                    <div class="tg-body" id="tg-chat">
+                        <div class="msg msg-user">
+                            Продаётся 2-комнатная квартира площадью 65 м² в Алматы. Стоимость 58 000 000 ₸. Рядом
+                            находятся школа, детский сад, супермаркет Magnum и автобусная остановка.
+                        </div>
+                        <!-- AI Message will be injected here via JS -->
+                    </div>
+                    <div class="tg-input-area">
+                        <div class="tg-input">Message...</div>
+                        <button class="tg-send-btn" id="demo-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Результаты -->
+    <section class="section results">
+        <div class="container">
+            <h2 class="section-title text-center">Почему это окупается с первого дня</h2>
+            <div class="cards-grid-2">
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>Экономия времени</h3>
+                    <p>Освободите до 31 часа каждый месяц. Вы больше не тратите вечера на придумывание текстов и
+                        перевод.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">🏢</div>
+                    <h3>Больше объектов</h3>
+                    <p>Берите в 2 раза больше квартир в работу. Пока конкуренты тратят время на рутину, вы занимаетесь
+                        показами.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Быстрее ответы клиентам</h3>
+                    <p>Ваши клиенты получают ответы мгновенно. Никаких ожиданий, договоры и оценка формируются за
+                        секунды.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Меньше рутины</h3>
+                    <p>Снимите с себя головную боль. Никакого стресса от написания постов и работы с переводчиками.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Для кого -->
+    <section class="section audience">
+        <div class="container">
+            <h2 class="section-title text-center">Кто использует KazProp AI</h2>
+            <div class="cards-grid-3">
+                <div class="audience-card glass-card">
+                    <div class="audience-header">
+                        <h3>Частный риелтор</h3>
+                    </div>
+                    <p>Работайте в 2 раза быстрее. Увеличьте количество активных объектов без найма ассистентов.</p>
+                </div>
+                <div class="audience-card glass-card highlight-border">
+                    <div class="audience-header">
+                        <h3>Агентство недвижимости</h3>
+                        <span class="badge-mini">Популярно</span>
+                    </div>
+                    <p>Ускорьте работу каждого брокера в команде. Стандартизируйте качество общения с клиентами.</p>
+                </div>
+                <div class="audience-card glass-card">
+                    <div class="audience-header">
+                        <h3>Застройщик</h3>
+                    </div>
+                    <p>Менеджеры отдела продаж быстрее отвечают на заявки и за секунды выдают презентации объектов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Почему Telegram -->
+    <section class="section comparison">
+        <div class="container">
+            <h2 class="section-title text-center">Зачем изучать сложные CRM?</h2>
+            <div class="comparison-grid">
+                <div class="compare-card old-crm">
+                    <div class="compare-header">
+                        <h3>Обычная CRM</h3>
+                    </div>
+                    <ul class="compare-list">
+                        <li class="negative">❌ Долгое обучение</li>
+                        <li class="negative">❌ Нужно устанавливать приложение</li>
+                        <li class="negative">❌ Сложный интерфейс</li>
+                        <li class="negative">❌ Отнимает время на заполнение</li>
+                    </ul>
+                </div>
+                <div class="compare-divider">VS</div>
+                <div class="compare-card new-ai glass-card">
+                    <div class="compare-header">
+                        <h3>KazProp AI</h3>
+                    </div>
+                    <ul class="compare-list">
+                        <li class="positive">✅ Работает в привычном Telegram</li>
+                        <li class="positive">✅ Никаких установок и регистраций</li>
+                        <li class="positive">✅ 0 минут на обучение</li>
+                        <li class="positive">✅ Работает 24/7 без выходных</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Ранний доступ -->
+    <section id="early-access" class="section pricing">
+        <div class="background-glow pricing-glow"></div>
+        <div class="container text-center">
+            <h2 class="section-title">Станьте одним из первых</h2>
+            <p class="section-subtitle">Зафиксируйте цену навсегда для ранних пользователей.</p>
+
+            <div class="pricing-card glass-card">
+                <div class="pricing-header">
+                    <h3>Ранний доступ</h3>
+                    <div class="price">4 900 ₸ <span>/ месяц</span></div>
+                </div>
+                <div class="pricing-body">
+                    <ul class="pricing-features">
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" class="check-icon" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> безлимитная генерация объявлений</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" class="check-icon" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> поддержка русского языка</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" class="check-icon" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> поддержка казахского языка</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" class="check-icon" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> доступ через Telegram бот</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" class="check-icon" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> модуль оценки недвижимости</li>
+                    </ul>
+                </div>
+                <div class="pricing-footer">
+                    <a href="#cta" class="btn btn-primary full-width form-scroll-btn">Стать одним из первых 50
+                        пользователей</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section class="section faq">
+        <div class="container">
+            <h2 class="section-title text-center">FAQ</h2>
+            <div class="faq-list">
+                <div class="faq-item glass-card">
+                    <div class="faq-question">Что такое KazProp AI? <span class="faq-toggle">+</span></div>
+                    <div class="faq-answer">Это персональный AI-ассистент в Telegram, созданный специально для риелторов
+                        Казахстана. Помогает писать объявления, оценивать квартиры и составлять договоры.</div>
+                </div>
+                <div class="faq-item glass-card">
+                    <div class="faq-question">Нужно ли устанавливать отдельное приложение? <span
+                            class="faq-toggle">+</span></div>
+                    <div class="faq-answer">Нет, всё работает напрямую через ваш привычный Telegram. Никаких
+                        дополнительных приложений скачивать не нужно.</div>
+                </div>
+                <div class="faq-item glass-card">
+                    <div class="faq-question">Хорошо ли бот знает казахский язык? <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">Да, модель натренирована на качественный литературный и разговорный
+                        казахский язык, специфицированный для сферы недвижимости.</div>
+                </div>
+                <div class="faq-item glass-card">
+                    <div class="faq-question">Как происходит оплата? <span class="faq-toggle">+</span></div>
+                    <div class="faq-answer">Оплата взимается ежемесячно. Вы привязываете карту (или платите переводом) и
+                        получаете полный безлимитный доступ к функциям бота.</div>
+                </div>
+                <div class="faq-item glass-card">
+                    <div class="faq-question">Я не разбираюсь в технологиях. Справлюсь ли я? <span
+                            class="faq-toggle">+</span></div>
+                    <div class="faq-answer">Если вы умеете отправлять сообщения в Telegram или WhatsApp, вы умеете
+                        пользоваться KazProp AI. Обучение занимает 0 минут.</div>
+                </div>
+                <div class="faq-item glass-card">
+                    <div class="faq-question">Зачем мне AI, если я могу писать сам? <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">Вы сэкономите 31+ часов в месяц. Это время вы можете потратить на реальные
+                        показы и закрытие сделок, вместо рутинной работы.</div>
+                </div>
+                <div class="faq-item glass-card">
+                    <div class="faq-question">Откуда берется оценка недвижимости? <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">Алгоритм анализирует текущие предложения на рынке, учитывая район, площадь и
+                        состояние ремонта, для получения максимально точной цены.</div>
+                </div>
+                <div class="faq-item glass-card">
+                    <div class="faq-question">Что если мне не понравится? <span class="faq-toggle">+</span></div>
+                    <div class="faq-answer">Мы вернём вам деньги за первый месяц или отменим подписку без лишних
+                        вопросов. Мы уверены в качестве своего продукта.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Финальный CTA + Форма заявки -->
+    <section id="cta" class="section cta text-center">
+        <div class="container cta-container glass-card">
+            <h2 class="section-title">Перестаньте тратить время на рутину.</h2>
+            <p class="section-subtitle">Попробуйте KazProp AI раньше конкурентов.</p>
+
+            <form id="lead-form" class="cta-form">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Ваше имя" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="phone" placeholder="Номер телефона (+7...)" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="telegram" placeholder="Ваш ник в Telegram (@username)" required>
+                </div>
+                <button type="submit" class="btn btn-primary full-width" id="submit-btn"
+                    style="padding: 16px; font-size: 1.125rem;">Получить доступ</button>
+                <div class="form-status" id="form-status"></div>
+            </form>
+            <div class="secure-text">🔒 Ваши данные надежно защищены</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 KazProp AI. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
